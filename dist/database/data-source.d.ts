@@ -1,0 +1,14 @@
+import 'reflect-metadata';
+import 'dotenv/config';
+import { DataSource } from 'typeorm';
+import { CapacidadDiaModelo } from './entities/capacidad-dia.entity.js';
+import { DetallePedidoModelo } from './entities/detalle-pedido.entity.js';
+import { PagoModelo } from './entities/pago.entity.js';
+import { PedidoModelo } from './entities/pedido.entity.js';
+import { PresentacionModelo } from './entities/presentacion.entity.js';
+import { ProductoModelo } from './entities/producto.entity.js';
+import { ReembolsoModelo } from './entities/reembolso.entity.js';
+import { SancionModelo } from './entities/sancion.entity.js';
+import { UsuarioModelo } from './entities/usuario.entity.js';
+export declare const entidadesMiskila: (typeof CapacidadDiaModelo | typeof UsuarioModelo | typeof PedidoModelo | typeof ProductoModelo | typeof PresentacionModelo | typeof DetallePedidoModelo | typeof PagoModelo | typeof ReembolsoModelo | typeof SancionModelo)[];
+export declare const AppDataSource: DataSource;
